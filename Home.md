@@ -7,28 +7,28 @@ Aid projects have a lengthy process of preparation, approval, and implementation
 
 ### TASKS
 #### Digitization: 
-Select a month/year from this [document](https://docs.google.com/spreadsheets/d/1R0da7v4n7KB1xXh24gAsnGwxt5zX6BXlHU7YpnKTPYU/edit?gid=0#gid=0), 
-For examples of completed MOS digitization, check out the sheet for rows marked "Completed"
-Create a new google sheet for your MOS in the folder for the decade/year/month of your choice
-Copy and paste the information from the MOS to the google sheet — formatting the information into clear rows and columns 
-Each project is one row, each column one element of information about the project
+* Select a month/year from this [document](https://docs.google.com/spreadsheets/d/1R0da7v4n7KB1xXh24gAsnGwxt5zX6BXlHU7YpnKTPYU/edit?gid=0#gid=0), 
+* For examples of completed MOS digitization, check out the sheet for rows marked "Completed"
+* Create a new google sheet for your MOS in the folder for the decade/year/month of your choice
+* Copy and paste the information from the MOS to the google sheet — formatting the information into clear rows and columns 
+* Each project is one row, each column one element of information about the project
 #### Automation:
-Work with other RAs to write R/Python code that automates any of the processes in digitization
+* Work with other RAs to write R/Python code that automates any of the processes in digitization
 #### Data management
-Combine spreadsheets for different months/years
-Identify projects over time
-Merge with other World Bank datasets (project outcomes, contracts, procurements)
+* Combine spreadsheets for different months/years
+* Identify projects over time
+* Merge with other World Bank datasets (project outcomes, contracts, procurements)
 #### Historical background
-Create google doc for each individual cancelled project
-Identify the cancelled project
-Keywords: deferred, withdrawn, discontinued, cancelled
-Record the cancelled project in [this sheet](https://docs.google.com/spreadsheets/d/1wb84f2pHTIUNQFtCv4III4ExM6rV4BH5s5TimgKnrXM/edit?gid=0#gid=0)
-Google search name of project, year, country
-Any additional identifying details
-Record all relevant sources
-If there are many, only record useful sources
-If no info, look at country info in the year/month project was cancelled
-Folder [“Historical”](https://docs.google.com/document/d/11NosumoC4zjzFCDQCgygn1vMYx8Ss62-hPULGrgcmbs/edit?usp=share_link) contains examples of completed histories
+* Create google doc for each individual cancelled project
+* Identify the cancelled project
+* Keywords: deferred, withdrawn, discontinued, cancelled
+* Record the cancelled project in [this sheet](https://docs.google.com/spreadsheets/d/1wb84f2pHTIUNQFtCv4III4ExM6rV4BH5s5TimgKnrXM/edit?gid=0#gid=0)
+* Google search name of project, year, country
+* Any additional identifying details
+* Record all relevant sources
+* If there are many, only record useful sources
+* If no info, look at country info in the year/month project was cancelled
+* Folder [“Historical”](https://docs.google.com/document/d/11NosumoC4zjzFCDQCgygn1vMYx8Ss62-hPULGrgcmbs/edit?usp=share_link) contains examples of completed histories
 
 ## Superstar Bureaucrats from the Global South
 A large and growing body of evidence suggests that individual bureaucrats who work for international financial institutions have an impact on their outcomes: high-quality bureaucrats produce high-quality results. Far less attention has been paid to the individual bureaucrats who represent client countries to these institutions. We use a novel source of data to identify the individuals that client countries designate as “contact points” to the World Bank. These bureaucrats, when associated with higher-quality projects early on, are associated with greater numbers of future projects and future projects of higher quality. We then show that client countries use “superstar” bureaucrats to strategically get more, and strategically targeted, projects. However, the success of these superstar bureaucrats also makes them targets for hiring by the World Bank and other international organizations. Using a new dataset of client country bureaucrat employment histories, we show that bureaucrats associated consistently with more successful projects are more likely to subsequently work for international actors. This, in turn, disrupts  recipient countries’ investments in bureaucratic quality. International organization brain drain undermines client countries’ ability to strategically target World Bank projects. 
